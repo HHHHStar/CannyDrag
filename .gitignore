@@ -1,0 +1,46 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Local datasets and model weights
+/data/
+/dataset/
+/datasets/
+/[Dd]rag[Bb]ench/
+/DragBench-Line/
+/DragBench-Region/
+/checkpoints/
+/weights/
+/lora/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+
+# Gradio, inference and evaluation
+.gradio/
+gradio_cached_examples/
+.cache/
+/output/
+/outputs/
+/results/
+/logs/
+*.log
+*.zip
+*.tar.gz
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
