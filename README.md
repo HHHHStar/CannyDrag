@@ -12,6 +12,7 @@
 </p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.43825">arXiv:2612.43825</a> &nbsp;·
   <a href="#installation">Installation</a>  · 
   <a href="#gradio-demo">Gradio Demo</a>  · 
   <a href="#datasets">Datasets</a>  · 
@@ -202,12 +203,16 @@ Please feel free to contact Sida Huang at [sidahuang2001@gmail.com](mailto:sidah
 
 ## Citation
 
-If you use CannyDrag, DragBench-Line, or DragBench-Region in your research, please cite our manuscript. We will update this entry once the preprint is available on arXiv.
+If you use CannyDrag, DragBench-Line, or DragBench-Region in your research, please cite our [paper](https://arxiv.org/abs/2612.43825).
 
 ```bibtex
-@unpublished{huang_cannydrag,
-  title  = {{CannyDrag}: Unified Point, Line, and Region Drag Editing via canny guidance},
-  author = {Huang, Sida and Gao, Yilan and Zhang, Hongyuan and Li, Xuelong},
-  note   = {Unpublished manuscript}
+@misc{huang_cannydrag,
+  title         = {{CannyDrag}: Unified Point, Line, and Region Drag Editing via canny Guidance},
+  author        = {Huang, Sida and Gao, Yilan and Zhang, Hongyuan and Li, Xuelong},
+  year          = {2026},
+  eprint        = {2612.43825},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.43825}
 }
 ```
